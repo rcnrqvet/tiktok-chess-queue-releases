@@ -8,7 +8,7 @@ Play your TikTok LIVE viewers on Chess.com without keeping a list by hand. Viewe
 
 Pick the file that ends in **`.exe`**. The other files on that page are for automatic updates. Needs 64-bit Windows 10 or 11.
 
-![The dashboard: who is playing now, the queue with Chess.com ratings, and recent gifts](images/dashboard.png)
+![The dashboard: who is playing now, the queue with Chess.com ratings, and the gift list](images/dashboard.png)
 
 | On your stream | On your phone |
 | :---: | :---: |
@@ -24,7 +24,7 @@ Pick the file that ends in **`.exe`**. The other files on that page are for auto
 
 1. **Connect.** Go LIVE on TikTok, type your TikTok username at the top of the app and click **Connect**.
 2. **Copy the overlay link.** Open the **Stream overlay** tab and click **Copy widget link**.
-3. **Add it to TikTok LIVE Studio.** Add a **Link** source, paste the link, turn on **Custom resolution** and enter the size:
+3. **Add it to TikTok LIVE Studio.** Add a **Link** source, paste the whole link, including `#tiktok.studio` at the end, turn on **Custom resolution** and enter the size:
 
    | Overlay | Width | Height |
    | :--- | :---: | :---: |
@@ -39,15 +39,33 @@ To practise before you go LIVE, use the **Test** tab. It adds pretend viewers an
 
 They type `!play` and their Chess.com username in chat, for example `!play my_chess_name`. You can change the command in **Settings**.
 
-| Gift | Coins | What it does |
-| :--- | :---: | :--- |
-| Finger Heart | 5 | Up 1 place |
-| Scented Candle | 20 | Up 2 places |
-| Rock Star | 299 | Straight to #1 |
+## What gifts do
 
-- Combos count in full: three Finger Hearts move a viewer up 3 places.
+Any gift counts by its coins, whatever its name:
+
+| One gift worth | Example on the overlay | What it does |
+| :--- | :--- | :--- |
+| 5 coins or more | Finger Heart | Up 1 place |
+| 20 coins or more | Perfume | Up 2 places |
+| 299 coins or more | Corgi | To the top |
+| 1,000 coins or more, combos count | | To the top, and 3 games in a row |
+
+- A gift gets the highest line it reaches, so a 100-coin gift moves a viewer up 2 places.
+- Combos count in full: three Finger Hearts move a viewer up 3 places. Five separate 1-coin gifts do not add up to 5.
+- When several people pay for the top, the first to pay plays first. Smaller gifts cannot pass them. You can change both in **Settings**.
 - A gift sent before joining is saved and used when that viewer joins.
-- Finger Heart and Scented Candle cannot pass someone who used Rock Star. You can turn this off in **Settings**.
+- If someone who paid for the top misses their turn, their spot is saved once for when they join again.
+
+**Change it while you are live.** Open the **Gifts** tab to edit the names, coins and moves, or add a line (up to 6). The overlay follows right away. The number of games in a row and the coins for it are there too.
+
+## During the stream
+
+1. **Next player** calls the first person in the queue and starts a 60-second timer.
+2. **Challenge on Chess.com** opens a new game on the PC with their name filled in. Send the challenge.
+3. **Game started** stops the timer. If they do not show up, press **No-show** to call the next one.
+4. When the game is over, press **Next player** again. If they have games in a row left, the button says **Next game**.
+
+**Undo** takes back your last step. Gifts and joins that came in since then stay.
 
 ## Updates
 
@@ -80,6 +98,18 @@ Put the phone on the same Wi-Fi as the PC; mobile data and most guest networks d
 <summary><b>The overlay is empty or has stopped</b></summary>
 
 The app has to be running on the same PC as LIVE Studio. If you reset the overlay link in **Settings**, copy the new one into LIVE Studio.
+</details>
+
+<details>
+<summary><b>LIVE Studio says the URL is incorrect</b></summary>
+
+Copy the link again from the **Stream overlay** tab and paste all of it, including `#tiktok.studio` at the end.
+</details>
+
+<details>
+<summary><b>The overlay still shows the old look after an update</b></summary>
+
+Refresh the Link source in LIVE Studio. The link itself stays the same.
 </details>
 
 <details>
