@@ -47,16 +47,41 @@ Any gift counts by its coins, whatever its name:
 | :--- | :--- | :--- |
 | 5 coins or more | Finger Heart | Up 1 place |
 | 20 coins or more | Perfume | Up 2 places |
-| 299 coins or more | Corgi | To the top |
-| 1,000 coins or more, combos count | | To the top, and 3 games in a row |
+| 500 coins or more | Money Gun | Straight to #1 |
+| 1,000 coins or more, combos count | | Straight to #1, and 3 games in a row |
 
 - A gift gets the highest line it reaches, so a 100-coin gift moves a viewer up 2 places.
 - Combos count in full: three Finger Hearts move a viewer up 3 places. Five separate 1-coin gifts do not add up to 5.
-- When several people pay for the top, the first to pay plays first. Smaller gifts cannot pass them. You can change both in **Settings**.
+- When several people send a top gift, the newest one takes #1 and the others move down one. Smaller gifts cannot pass them. You can change both in **Settings**.
 - A gift sent before joining is saved and used when that viewer joins.
 - If someone who paid for the top misses their turn, their spot is saved once for when they join again.
 
-**Change it while you are live.** Open the **Gifts** tab to edit the names, coins and moves, or add a line (up to 6). The overlay follows right away. The number of games in a row and the coins for it are there too.
+### Change the gifts while you are live
+
+<img src="images/picker.png" width="380" align="right" alt="The gift list, with a picture, name and coin value for each TikTok gift">
+
+Open the **Gifts** tab. The overlay follows every change right away.
+
+- **Choose another gift:** click its picture and pick one from the list of 112 TikTok gifts. Search by name or coins.
+- **Add a gift:** click **Add a gift**. Up to 6 fit on the stream.
+- **Use a gift that is not in the list:** click **Add a gift**, then **Type my own**. It gets a gift box as its picture.
+- **Change what a gift does:** edit its coins or its move, from up 1 to the top.
+- **Games in a row:** set how many games, and from how many coins.
+
+TikTok changes gifts and prices now and then. If a price in the list is out of date, type the new one over it.
+
+<br clear="right">
+
+## Colors
+
+![The same overlay in the Midnight, Violet, Neon and Blossom color schemes](images/colors.png)
+
+Open the **Stream overlay** tab and scroll down to **Colors**. The scheme is used on the overlay, in the app and on your phone, and it changes on stream right away.
+
+- **Ready-made:** Burgundy, Midnight, Violet, Ocean, Forest, Walnut, Charcoal, Neon, Blossom and Daylight.
+- **Your own:** pick four colors, for the background, the squares, the player at the board and top gifts. They stay saved as **My colors** when you try a ready-made scheme.
+
+Text adjusts by itself so it stays readable.
 
 ## During the stream
 
