@@ -2,13 +2,13 @@
 
 # Chess Queue
 
-Play your TikTok LIVE viewers on Chess.com without keeping a list by hand. Viewers join from chat, gifts move them up, and the queue shows on your stream.
+Play your TikTok LIVE viewers on Chess.com without keeping a list by hand. Viewers join from chat, everyone gets a fair turn, and the queue shows on your stream.
 
 ### [Download for Windows](https://github.com/rcnrqvet/tiktok-chess-queue-releases/releases/latest)
 
 Pick the file that ends in **`.exe`**. The other files on that page are for automatic updates. Needs 64-bit Windows 10 or 11.
 
-![The dashboard: who is playing now, the queue with Chess.com ratings, and the gift list](images/dashboard.png)
+![The dashboard: who is playing now, the queue with Chess.com ratings, and the rules for the order](images/dashboard.png)
 
 | On your stream | On your phone |
 | :---: | :---: |
@@ -23,7 +23,7 @@ Pick the file that ends in **`.exe`**. The other files on that page are for auto
 ## Set up your stream
 
 1. **Connect.** Go LIVE on TikTok, type your TikTok username at the top of the app and click **Connect**.
-2. **Copy the overlay link.** Open the **Stream overlay** tab and click **Copy widget link**.
+2. **Copy the overlay link.** Open the **Overlay** tab and click **Copy widget link**.
 3. **Add it to TikTok LIVE Studio.** Add a **Link** source, paste the whole link, including `#tiktok.studio` at the end, turn on **Custom resolution** and enter the size:
 
    | Overlay | Width | Height |
@@ -33,42 +33,48 @@ Pick the file that ends in **`.exe`**. The other files on that page are for auto
 
 4. **Connect your phone, if you want.** Click **Phone** and scan the QR code. The phone has to be on the same Wi-Fi as the PC.
 
-To practise before you go LIVE, use the **Test** tab. It adds pretend viewers and gifts.
+To practise before you go LIVE, use the **Test** tab. It adds pretend viewers, puzzles and thank-yous. Clear the queue afterwards.
 
 ## How viewers join
 
 They type `!play` and their Chess.com username in chat, for example `!play my_chess_name`. You can change the command in **Settings**.
 
-## What gifts do
+## Who plays next
 
-Any gift counts by its coins, whatever its name:
+Everyone joins for free, and gifts never change the order.
 
-| One gift worth | Example on the overlay | What it does |
-| :--- | :--- | :--- |
-| 5 coins or more | Finger Heart | Up 1 place |
-| 20 coins or more | Perfume | Up 2 places |
-| 500 coins or more | Money Gun | Straight to #1 |
-| 1,000 coins or more, combos count | | Straight to #1, and 3 games in a row |
+| Rule | What it does |
+| :--- | :--- |
+| First game | Whoever has not played in this LIVE goes ahead of everyone who has |
+| Regulars | Viewers who chat or join the queue in 3 or more of your LIVEs start 2 places higher |
+| Puzzles | The first right answer in chat moves up 2 places |
+| Second chance | Whoever misses their turn can join again and gets #2, once per LIVE |
 
-- A gift gets the highest line it reaches, so a 100-coin gift moves a viewer up 2 places.
-- Combos count in full: three Finger Hearts move a viewer up 3 places. Five separate 1-coin gifts do not add up to 5.
-- When several people send a top gift, the newest one takes #1 and the others move down one. Smaller gifts cannot pass them. You can change both in **Settings**.
-- A gift sent before joining is saved and used when that viewer joins.
-- If someone who paid for the top misses their turn, their spot is saved once for when they join again.
+- The next player is never passed.
+- Regulars are counted from version 1.1.0 on, so the first ones appear in your third LIVE after the update.
+- You can change these rules or turn them off in the **Order** and **Puzzle** tabs, also while you are live. The overlay follows right away.
+- **Games for each player** in the **Order** tab gives everyone more than one game in a row.
 
-### Change the gifts while you are live
+### Why gifts do not count
 
-<img src="images/picker.png" width="380" align="right" alt="The gift list, with a picture, name and coin value for each TikTok gift">
+TikTok can take away a LIVE's monetization for gift baiting, and for offering something in exchange for gifts, follows or likes. Versions before 1.1.0 gave places for gifts, so please update.
 
-Open the **Gifts** tab. The overlay follows every change right away.
+Nobody outside TikTok can promise what is allowed, and what you say on stream counts too. Do not offer a place for a gift, a follow, a like or a share. TikTok's own pages: [LIVE Monetization Guidelines](https://www.tiktok.com/live/creators/en-US/rules_and_guidance/live_monetization_guidelines) and [LIVE feature guidelines](https://www.tiktok.com/live/creators/en-US/live-feature-guidelines).
 
-- **Choose another gift:** click its picture and pick one from the list of 112 TikTok gifts. Search by name or coins.
-- **Add a gift:** click **Add a gift**. Up to 6 fit on the stream.
-- **Use a gift that is not in the list:** click **Add a gift**, then **Type my own**. It gets a gift box as its picture.
-- **Change what a gift does:** edit its coins or its move, from up 1 to the top.
-- **Games in a row:** set how many games, and from how many coins.
+The **Order** tab also has a head start for followers. It is off for the same reason.
 
-TikTok changes gifts and prices now and then. If a price in the list is out of date, type the new one over it.
+## Puzzles
+
+<img src="images/puzzle.png" width="380" align="right" alt="The overlay with a chess puzzle, the time left and the next three players">
+
+Open the **Puzzle** tab and click **Start a puzzle**. A position where one move is checkmate appears on your stream for 60 seconds.
+
+- Viewers type the move in chat, such as `Queen b5` or `Qb5`. Everyone has one try.
+- The first right answer moves up 2 places. If that viewer is not in the queue yet, they move up when they join.
+- Each viewer can win once per LIVE.
+- **Show me the answer** shows it only to you.
+
+120 puzzles are built in. The time and the number of places are in the same tab.
 
 <br clear="right">
 
@@ -76,10 +82,10 @@ TikTok changes gifts and prices now and then. If a price in the list is out of d
 
 ![The same overlay in the Midnight, Violet, Neon and Blossom color schemes](images/colors.png)
 
-Open the **Stream overlay** tab and scroll down to **Colors**. The scheme is used on the overlay, in the app and on your phone, and it changes on stream right away.
+Open the **Overlay** tab and scroll down to **Colors**. The scheme is used on the overlay, in the app and on your phone, and it changes on stream right away.
 
 - **Ready-made:** Burgundy, Midnight, Violet, Ocean, Forest, Walnut, Charcoal, Neon, Blossom and Daylight.
-- **Your own:** pick four colors, for the background, the squares, the player at the board and top gifts. They stay saved as **My colors** when you try a ready-made scheme.
+- **Your own:** pick four colors, for the background, the squares, the player at the board and highlights such as puzzle winners. They stay saved as **My colors** when you try a ready-made scheme.
 
 Text adjusts by itself so it stays readable.
 
@@ -88,9 +94,9 @@ Text adjusts by itself so it stays readable.
 1. **Next player** calls the first person in the queue and starts a 60-second timer.
 2. **Challenge on Chess.com** opens Chess.com on the PC and sends the challenge. Next to the button you see what it sends, for example **10 min, rated**.
 3. **Game started** stops the timer. If they do not show up, press **No-show** to call the next one.
-4. When the game is over, press **Next player** again. If they have games in a row left, the button says **Next game**.
+4. When the game is over, press **Next player** again. If they have another game left, the button says **Next game**.
 
-**Undo** takes back your last step. Gifts and joins that came in since then stay.
+**Undo** takes back your last step. Joins and puzzle wins that came in since then stay.
 
 ### Set up challenges
 
@@ -98,25 +104,19 @@ Text adjusts by itself so it stays readable.
 - Choose the time, and rated or unrated, under **Challenges** in **Settings**. It starts at 10 min, rated.
 - If the challenge does not go out, turn off **Send the challenge automatically**. The page then opens with the name filled in and you send it yourself.
 
-## Shoutouts for big gifters
+## Welcomes and thank-yous
 
-<img src="images/shoutout-votes.png" width="380" align="right" alt="The overlay with a gold shoutout at the top and chat votes under the current player">
+<img src="images/welcome-votes.png" width="380" align="right" alt="The overlay with a gold welcome at the top and chat votes under the current player">
 
-Whoever gifts 1,000 coins or more in one LIVE gets a shoutout on the overlay the first time they show up in each later LIVE. All their gifts in that LIVE count together, small ones too.
+**Welcomes** appear on the overlay when a viewer becomes a regular, and at their 10th, 25th, 50th, 100th, 200th and 300th LIVE. Under **Welcomes** in **Settings** you can turn them off, or add people by their TikTok @username to welcome them in every LIVE.
 
-It works by itself from version 1.0.6 on. Under **Shoutouts** in **Settings** you can:
-
-- turn it off, or change the number of coins
-- add people yourself by their TikTok @username, for example big gifters from before
-- remove anyone from the list
-
-To see what it looks like, open the **Test** tab and click **Show a shoutout**.
+**Thank-yous** go to everyone who sends a gift, and they are the same for every gift, small or large. When several people send gifts close together, they share one thank-you. You can turn this off in the **Order** tab.
 
 ## Chat votes on moves
 
 Viewers type a move in chat, such as `e7`, `Qe7` or `Horse g5`, and the overlay shows the three most popular ones. Everyone has one vote, it fades after 30 seconds, and your opponent cannot vote. The app never plays a move for you.
 
-This is off until you turn on **Show votes on stream** in the **Stream overlay** tab.
+This is off until you turn on **Show votes on stream** in the **Overlay** tab. A running puzzle takes the place of the votes.
 
 > **Important:** Chess.com does not allow help from other people during a game. Only use votes in unrated games where your opponent knows about it. While votes are on, the app sends unrated challenges.
 
@@ -133,7 +133,7 @@ Coming from version 1.0.0, a setup window opens one last time: click **Finish** 
 
 Closing the window only hides the app next to the clock. To quit, right-click its icon there and choose **Quit Chess Queue**.
 
-Your settings, queue and saved gifts stay as they are, and so does the overlay link in LIVE Studio.
+Your settings and queue stay as they are, and so does the overlay link in LIVE Studio. When you update to 1.1.0, places saved with gifts are removed. The **Activity** tab names who had one, so you can add them by hand.
 
 ## If something goes wrong
 
@@ -164,7 +164,7 @@ The app has to be running on the same PC as LIVE Studio. If you reset the overla
 <details>
 <summary><b>LIVE Studio says the URL is incorrect</b></summary>
 
-Copy the link again from the **Stream overlay** tab and paste all of it, including `#tiktok.studio` at the end.
+Copy the link again from the **Overlay** tab and paste all of it, including `#tiktok.studio` at the end.
 </details>
 
 <details>
