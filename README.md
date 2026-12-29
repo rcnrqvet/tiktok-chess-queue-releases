@@ -86,11 +86,41 @@ Text adjusts by itself so it stays readable.
 ## During the stream
 
 1. **Next player** calls the first person in the queue and starts a 60-second timer.
-2. **Challenge on Chess.com** opens a new game on the PC with their name filled in. Send the challenge.
+2. **Challenge on Chess.com** opens Chess.com on the PC and sends the challenge. Next to the button you see what it sends, for example **10 min, rated**.
 3. **Game started** stops the timer. If they do not show up, press **No-show** to call the next one.
 4. When the game is over, press **Next player** again. If they have games in a row left, the button says **Next game**.
 
 **Undo** takes back your last step. Gifts and joins that came in since then stay.
+
+### Set up challenges
+
+- Sign in to Chess.com in your normal browser first. The challenge can only be sent from there.
+- Choose the time, and rated or unrated, under **Challenges** in **Settings**. It starts at 10 min, rated.
+- If the challenge does not go out, turn off **Send the challenge automatically**. The page then opens with the name filled in and you send it yourself.
+
+## Shoutouts for big gifters
+
+<img src="images/shoutout-votes.png" width="380" align="right" alt="The overlay with a gold shoutout at the top and chat votes under the current player">
+
+Whoever gifts 1,000 coins or more in one LIVE gets a shoutout on the overlay the first time they show up in each later LIVE. All their gifts in that LIVE count together, small ones too.
+
+It works by itself from version 1.0.6 on. Under **Shoutouts** in **Settings** you can:
+
+- turn it off, or change the number of coins
+- add people yourself by their TikTok @username, for example big gifters from before
+- remove anyone from the list
+
+To see what it looks like, open the **Test** tab and click **Show a shoutout**.
+
+## Chat votes on moves
+
+Viewers type a move in chat, such as `e7`, `Qe7` or `Horse g5`, and the overlay shows the three most popular ones. Everyone has one vote, it fades after 30 seconds, and your opponent cannot vote. The app never plays a move for you.
+
+This is off until you turn on **Show votes on stream** in the **Stream overlay** tab.
+
+> **Important:** Chess.com does not allow help from other people during a game. Only use votes in unrated games where your opponent knows about it. While votes are on, the app sends unrated challenges.
+
+<br clear="right">
 
 ## Updates
 
@@ -111,6 +141,12 @@ Your settings, queue and saved gifts stay as they are, and so does the overlay l
 <summary><b>It will not connect to TikTok</b></summary>
 
 Start your LIVE first, then click **Connect**. Check the spelling of your username too.
+</details>
+
+<details>
+<summary><b>Chess.com asks me to log in when I send a challenge</b></summary>
+
+Log in to Chess.com in the browser that opened, then press **Challenge on Chess.com** again.
 </details>
 
 <details>
