@@ -54,7 +54,9 @@ They type `!play` and their Chess.com username in chat, for example `!play my_ch
 The app looks for a new version each time it starts and downloads it in the background. When it is ready, you can:
 
 - **Keep streaming.** It installs the next time you quit the app.
-- **Install it now.** Click **Restart and update**, then **Finish** in the setup window.
+- **Install it now.** Click **Restart and update**. The app closes, updates and opens again by itself in a few seconds.
+
+Coming from version 1.0.0, a setup window opens one last time: click **Finish** in it.
 
 Closing the window only hides the app next to the clock. To quit, right-click its icon there and choose **Quit Chess Queue**.
 
